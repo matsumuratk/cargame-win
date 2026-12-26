@@ -1,0 +1,29 @@
+# toolchain and build output (see BUILD.md)
+.toolchain/
+build/
+RAINRUNNER.exe
+
+# player data and logs
+save.txt
+rainrunner.log
+
+# intermediate files from asset generation (logs contain local paths)
+art/raw/
+art/logs/
+art/music/
+art/*.log
+art/*.out
+art/p1.txt
+
+# 90 MB video, distribute separately
+Trailer.mp4
+
+# release archives
+output/
+
+# secrets
+.env
+.env.*
+.envrc
+
+__pycache__/

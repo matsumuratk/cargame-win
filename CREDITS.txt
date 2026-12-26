@@ -1,0 +1,10 @@
+雨天決行 RAINRUNNER  使用ライブラリと素材
+
+raylib 6.2（zlib ライセンス。ウィンドウ・入力・音声出力・文字描画に使用。モニターなしでも起動できるよう一部改変）
+  GLFW / stb / miniaudio など raylib 同梱ライブラリを含む。全文は third_party/raylib_LICENSE
+書体（SIL Open Font License 1.1。全文は data/fonts/OFL.txt）
+  M PLUS 1p, Dela Gothic One, Chakra Petch, DotGothic16, Reggae One
+音楽  ACE-Step 1.5（MIT ライセンス）をこの PC 上で動かして生成
+効果音  tools/make_sfx.py による合成（録音素材・外部サービスは不使用）
+看板・壁面・人物・タイトル画像  OpenAI の画像生成で作成
+街・クルマ・敵の形状  プログラムで生成
